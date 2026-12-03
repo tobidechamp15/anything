@@ -1,0 +1,73 @@
+Delivered-To: tobidechamp15@gmail.com
+Received: by 2002:ad4:4434:0:b0:91c:6215:8b5f with SMTP id e20csp15954697qvt;
+        Wed, 2 Dec 2026 23:11:04 -0800 (PST)
+X-Forwarded-Encrypted: i=2; AL+hErEJ9wHbJS/SLMYGwmadKrLmRUHqzgH5CQCSefS0ZZElN2oXw6KQlWbG3F478h5tifAmMMPsGpKhMmzPmJi/@gmail.com
+X-Received: by 2002:a05:622a:1909:b0:55c:a104:ebe2 with SMTP id d75a77b69052e-55d7690eeb1mr821616481cf.9.1796281863908;
+        Wed, 02 Dec 2026 23:11:03 -0800 (PST)
+ARC-Seal: i=1; a=rsa-sha256; t=1796281863; cv=none;
+        d=google.com; s=arc-20260327;
+        b=UXlqHAq8nRXnQ3m3BfncoqMsXSnXah4Ts3hfXeZquwn4+Bhp69PTFZssYpF+Y83hDi
+         C9dL1/mH9zA9fc3r8hS+TC03oLLre5O29myfbpVs5WFED1Xw44kbjTlBck9PsYjHaxQF
+         J6Cw0i4P0d5raNjTPH6bDQ5235+99MKw4/MP/GY4026FDNKMcVOxqHrokFsez3VJ+f4I
+         a3M/hlKpjQ89n2SrVO/X2t9wkq07/U3Vl5sh1MOunmTe3L8NZxumJJoV4kmiGG9jIagB
+         rGp1Anvnd2JSa/kdRqPuyn4KMQM96CbiXA1y4C/xrEtLWjbxcTsqlm5ZtZQBIEx7/QH2
+         89Eg==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20260327;
+        h=feedback-id:list-unsubscribe-post:list-unsubscribe:from:date
+         :message-id:dkim-signature:dkim-signature;
+        bh=47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=;
+        fh=47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=;
+        b=pXmjGoFPAAh/tKO7ygZCblQg6wGh2wUoij33+umhEJiRFzuJAWvzQgtEuxWnjFEYSa
+         7tFOSlyN/KtKF6BN2sqR83kSmwVHSmFTZXOGSNWqPl2ICGU7MmxwwmB8XLKL7Mk5fakQ
+         SkjEeiSyazBSJuGyQRXV8jVrOeUGaQInbMfxiQxNUTflyjylDBxOymg0tvVIzZLnpamr
+         FWaYZu0TEnjybb+F97EA/zH8VwQIo7TWQo5TW33VRAHlq1bAXR4ScxcPzAY98WHoOoh4
+         ig9gljl0huP00RSXqLJc2/calcHQQ3iwaeHAEH2MyiNwHg5JyHsDIcaBKDoDS5hW59Px
+         yqWQ==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@accessbankplc.com header.s=nc2048 header.b=VTqLoIx3;
+       dkim=pass header.i=@env.etransmail.com header.s=fnc header.b=f7iLjLsM;
+       spf=pass (google.com: domain of 17962470317407684-74879-1-gmail.com@delivery.accessbankplc.com designates 103.69.40.212 as permitted sender) smtp.mailfrom=17962470317407684-74879-1-gmail.com@delivery.accessbankplc.com;
+       dmarc=pass (p=QUARANTINE sp=QUARANTINE dis=NONE) header.from=accessbankplc.com
+Return-Path: <17962470317407684-74879-1-gmail.com@delivery.accessbankplc.com>
+Received: from d40-212-smtp-out-us.etransmail.com (d40-212-smtp-out-us.etransmail.com. [103.69.40.212])
+        by mx.google.com with ESMTPS id d75a77b69052e-55d789c07c5si448938441cf.217.2026.12.02.23.11.03
+        for <tobidechamp15@gmail.com>
+        (version=TLS1_3 cipher=TLS_AES_256_GCM_SHA384 bits=256/256);
+        Wed, 02 Dec 2026 23:11:03 -0800 (PST)
+Received-SPF: pass (google.com: domain of 17962470317407684-74879-1-gmail.com@delivery.accessbankplc.com designates 103.69.40.212 as permitted sender) client-ip=103.69.40.212;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@accessbankplc.com header.s=nc2048 header.b=VTqLoIx3;
+       dkim=pass header.i=@env.etransmail.com header.s=fnc header.b=f7iLjLsM;
+       spf=pass (google.com: domain of 17962470317407684-74879-1-gmail.com@delivery.accessbankplc.com designates 103.69.40.212 as permitted sender) smtp.mailfrom=17962470317407684-74879-1-gmail.com@delivery.accessbankplc.com;
+       dmarc=pass (p=QUARANTINE sp=QUARANTINE dis=NONE) header.from=accessbankplc.com
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+	d=accessbankplc.com; s=nc2048;
+	h=feedback-id:list-unsubscribe-post:list-unsubscribe:from:message-id:from:to:
+	 subject;
+	bh=47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=;
+	b=VTqLoIx3jorIjyJi4z1iRq8ua5E/v5WTVeh44+ITQc4EYcEvGI0XSjKbEnAHAXqYqueYH6QmS+2IW
+	 I7xiYDAmt9LIbbWesSNahlTQcUrnkPsdRey5gioVZ71eVf++zt9t9PT9EAmSgE+n1K5jcVmDd777YR
+	 pFn8nOCO03leVnMK2jK7KS7polxif3BJGZsCqxkv6iHCQZWhjrINN5BZN+LnJlJroZrygDNiKxr3LH
+	 HZCXajQ0wsqHu/J5s4+n5rIfQ9b2uc5QFfWNvbg3s7Z9trojkqovs6z+ehvPiDQgHFsFXrBM5g2CtH
+	 lSeFpjQ/y3rxt23uUuS1caGvmQA8/5g==
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+	d=env.etransmail.com; s=fnc;
+	h=feedback-id:list-unsubscribe-post:list-unsubscribe:from:message-id:from:to:
+	 subject;
+	bh=47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=;
+	b=f7iLjLsMvw+tIid9BellMFTRQZYkRnNeVRMrfUauc0fIjFQ4HGEqo41Vj52GISPq4QXMrqoXK8/B4
+	 4R1ejhuIBXZ4hJ0FFxR3S2jNTQZ2UYUr2QhfeXpJcLar2IXRW26P7MStSDfrmR/xVR4C5U/amA+sYp
+	 BX6VSbLWKv4OSQzk=
+Message-Id: <20261203071101.78B63A0006D5@gcpsmtpeu9-rl.falconide.com>
+Date: Thu, 03 Dec 2026 12:41:03 +0530
+From: no_reply@accessbankplc.com
+X-InjTime: 1796281861
+List-Unsubscribe: <>, <mailto:17962470317407684-74879-fncunsub@usub.ftrans03.com?subject=Unsubscribe>
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+Feedback-ID: NzQ4Nzk6MjAyNjEyMDNfMTI6:pepipostE
+X-FNCID: 74879-17962470317407684-0
+X-Traffic-Type: 74879-3
+X-Mailer: NetcoreCloud Mailer
+
+ 

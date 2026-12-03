@@ -1,7 +1,70 @@
-h1{
-    color: red;
-    background: #000;
-    font-size: 20px;
-    font-weight: 900;
-    font-family: Poppins;
+* {
+  font-family: Poppins;
+}
+
+h1 {
+  /* This is an example of type selector */
+  color: red;
+  background: #000;
+  font-size: 20px;
+  font-weight: 900;
+  font-family: Poppins;
+}
+
+.image-section {
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: start;
+}
+div .nonso-picture {
+  padding-left: 90px;
+}
+.title,
+.description {
+  font-size: 50px;
+  color: blue;
+  /* width: fit-content; */
+  text-align: left;
+  padding: 12px 30px; /* padding-top= 12 padding-bottom= 12 padding left and right is 30 */
+  padding: 12px; 
+}
+
+.title:hover {
+  text-align: right;
+  color: red;
+  /* font-size: 70px; */
+  text-transform: lowercase;
+  transition: 0.5s ease-in-out;
+  background: rgb(180, 175, 175);
+}
+.striked {
+  text-decoration: line-through;
+}
+.title::first-letter {
+  color: black;
+}
+div .title {
+  color: red;
+  font-size: 40px;
+}
+#id{
+  
+}
+div .description {
+  color: rosybrown;
+  font-size: 30px;
+}
+
+a {
+  color: #c85959;
+  text-decoration: none;
+  font-weight: 900;
+  font-size: 35px;
+}
+
+a:visited {
+  color: purple;
+}
+a:hover {
+  text-decoration: underline;
 }
