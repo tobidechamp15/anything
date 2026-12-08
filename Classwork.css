@@ -1,0 +1,134 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: whitesmoke;
+  margin: 0;
+  padding: 0;
+}
+
+.header {
+  background-color: darkblue;
+  color: white;
+  padding: 15px 30px;
+}
+
+.logo h2 {
+  display: inline;
+  margin-left: 10px;
+}
+
+.logo p {
+  font-size: 11px;
+  color: #cccccc;
+  margin: 0;
+  margin-left: 45px;
+}
+
+.circle {
+  background-color: #eab308;
+  color: black;
+  padding: 8px 12px;
+  border-radius: 50%;
+  font-weight: bold;
+}
+
+.nav {
+  float: right;
+  margin-top: -30px;
+}
+
+.nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 15px;
+  font-size: 14px;
+}
+
+.nav a.active {
+  color: #eab308;
+}
+
+.banner {
+  background-color: darkblue;
+  color: white;
+  padding: 40px 30px;
+}
+
+.badge {
+  background-color: yellow;
+  color: black;
+  padding: 4px 8px;
+  font-size: 11px;
+  font-weight: bold;
+  border-radius: 3px;
+}
+
+.main {
+  width: 90%;
+  margin: 20px auto;
+}
+
+.left-side {
+  width: 65%;
+  float: left;
+}
+
+.right-side {
+  width: 30%;
+  float: right;
+}
+
+.box {
+  background-color: white;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+}
+
+.box h3 {
+  border-bottom: 3px solid #eab308;
+  padding-bottom: 5px;
+  display: inline-block;
+}
+
+.photo-blue {
+  background-color: #1d4ed8;
+  color: white;
+  width: 200px;
+  height: 100px;
+  text-align: center;
+  line-height: 100px;
+  border-radius: 5px;
+}
+
+.photo-green {
+  background-color: #15803d;
+  color: white;
+  width: 200px;
+  height: 100px;
+  text-align: center;
+  line-height: 100px;
+  border-radius: 5px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+th {
+  background-color: darkblue;
+  color: white;
+  padding: 10px;
+  text-align: left;
+}
+
+td {
+  padding: 10px;
+  border-bottom: 1px solid white;
+}
+
+.highlight {
+  background-color: lightyellow;
+  font-weight: bold;
+}

@@ -23,7 +23,7 @@ div .nonso-picture {
 .description {
   font-size: 50px;
   color: blue;
-  /* width: fit-content; */
+  width: fit-content;
   text-align: left;
   padding: 12px 30px; /* padding-top= 12 padding-bottom= 12 padding left and right is 30 */
   padding: 12px; 

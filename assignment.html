@@ -1,4 +1,4 @@
-<!doctype html>
+<!-- <!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -11,18 +11,20 @@
     />
   </head>
   <body>
-    <h1 style="color: red; background-color: black; padding-left: 20px">
+    <h1 style="color: red; background-color: black; padding-left: 20px; position: fixed; top: 0; z-index:1;">
       Tobi's Profile Page
     </h1>
+     <aside style="width: 250px; position: fixed; left: 0;height: 100vh; background-color: green; z-index: 1;"></aside> 
     <br />
     <hr />
     <br />
-    <div class="image-section nonso-picture">
+    <div class="image-section nonso-picture" style="position: relative;z-index: 1; background: red;">
       <img
         src="bg_image.jpg"
         alt="photo"
         style="
-          width: 120px;
+          width: 60%;
+          max-width: 400px;
           height: 150px;
           border-radius: 5px;
           border: 1px dashed;
@@ -41,7 +43,7 @@
     <h2 id="etchtuu">Maths and Science</h2>
     <p>Water is H <sub>2</sub>O | x <sup>2</sup> + 3x-4</p>
 
-    <h2>Sale Price</h2>
+    <h2 style="position: sticky; top: 50px; background-color: white;">Sale Price</h2>
     <p>
       Phone: <del style="background-color: rgb(172, 107, 107)">N150,000</del>
       <u><del>N</del>120,000</u>
@@ -86,10 +88,170 @@
 
     <p class="title">HTML</p>
     <div>
-      <p class="title">HTML </p>
+      <div style="position: relative; width: fit-content">
+        <span class="title">HTML </span>
+        <span
+          style="
+            position: absolute;
+            top: 0;
+            right: 0;
+            background-color: red;
+            padding: 5px;
+            color: white;
+            font-size: 10px;
+            border-radius: 100%;
+          "
+          >23</span
+        >
+      </div>
       <p class="description">It is very boring</p>
       <p class="description">It is very simple</p>
       <span id="id"><b>Price:</b> $143 <span class="striked">$434</span></span>
     </div>
+  </body>
+</html> -->
+
+<!doctype html>
+<html>
+  <head>
+    <title>Lagos Lions FC</title>
+    <link rel="stylesheet" href="Classwork.css" />
+  </head>
+  <body>
+    <div class="header">
+      <div class="logo">
+        <span class="circle">L</span>
+        <h2>Lagos Lions FC</h2>
+        <p>EST. 1998</p>
+      </div>
+      "
+      <div class="nav">
+        <a href="#" class="active">Home</a>
+        <a href="#">Fixtures</a>
+        <a href="#">Squad</a>
+        <a href="#">News</a>
+        <a href="#">Shop</a>
+      </div>
+    </div>
+
+    <div class="banner">
+      <span class="badge">MATCH DAY</span>
+      <h1>Lions Roar Again at Home</h1>
+      <p>
+        Join 20,000 fans this Saturday as we face the Eagles in the final game
+        of the season.
+      </p>
+    </div>
+
+    <div class="main">
+      <div class="left-side">
+        <div class="box">
+          <h3>Latest News</h3>
+
+          <div class="news-item">
+            <small>12 NOVEMBER 2026</small>
+            <h4>Captain signs a new two-year deal</h4>
+            <p>
+              Our <b>captain</b> says he is <i>proud</i> to stay and wants to
+              <b>win the league</b> before he retires.
+            </p>
+            <p>
+              The club also confirmed a new training ground will open next year.
+            </p>
+            <div class="photo-blue">Photo: team celebration</div>
+          </div>
+
+          <hr />
+
+          <div class="news-item">
+            <div class="photo-green">Photo: new stadium</div>
+            <small>8 NOVEMBER 2026</small>
+            <h4>Stadium upgrade is almost done</h4>
+            <p>
+              New seats, new floodlights and a bigger fan shop. Capacity rises
+              from 18,000 to 20,000 seats.
+            </p>
+            <p>
+              Season tickets: <del>₦45,000</del> <b>₦38,000</b> until Friday.
+            </p>
+          </div>
+        </div>
+
+        <div class="box">
+          <h3>League Table</h3>
+          <table>
+            <tr>
+              <th>Pos</th>
+              <th>Club</th>
+              <th>P</th>
+              <th>W</th>
+              <th>D</th>
+              <th>L</th>
+              <th>Pts</th>
+            </tr>
+            <tr>
+              <td>1</td>
+              <td>Kano Eagles</td>
+              <td>37</td>
+              <td>22</td>
+              <td>9</td>
+              <td>6</td>
+              <td>75</td>
+            </tr>
+            <tr class="highlight">
+              <td>2</td>
+              <td>Lagos Lions</td>
+              <td>37</td>
+              <td>21</td>
+              <td>10</td>
+              <td>6</td>
+              <td>73</td>
+            </tr>
+            <tr>
+              <td>3</td>
+              <td>Abuja Stars</td>
+              <td>37</td>
+              <td>19</td>
+              <td>8</td>
+              <td>10</td>
+              <td>65</td>
+            </tr>
+            <tr>
+              <td>4</td>
+              <td>Enugu Rangers</td>
+              <td>37</td>
+              <td>17</td>
+              <td>11</td>
+              <td>9</td>
+              <td>62</td>
+            </tr>
+          </table>
+        </div>
+      </div>
+
+      <div class="right-side">
+        <div class="box">
+          <h3>Next Fixtures</h3>
+          <ul>
+            <li>Sat: Lions vs Eagles</li>
+            <li>Wed: Stars vs Lions</li>
+            <li>Sun: Lions vs Rangers</li>
+          </ul>
+        </div>
+
+        <div class="box">
+          <h3>Top Scorers</h3>
+          <ol>
+            <li>Chidi Okafor (18)</li>
+            <li>Tunde Bello (14)</li>
+            <li>Samuel Eze (11)</li>
+          </ol>
+        </div>
+
+        <!-- TODO: add Football Words and Fan Poll here -->
+      </div>
+    </div>
+
+    <!-- TODO: finish the footer -->
   </body>
 </html>
